@@ -1,0 +1,4 @@
+package com.beasthr10.lldproject3.dto;
+
+public class CreateBookingRequestDTO {
+}
